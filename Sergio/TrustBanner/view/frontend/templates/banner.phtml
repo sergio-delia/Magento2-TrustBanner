@@ -1,0 +1,15 @@
+<?php $banners = $block->getBanners(); ?>
+
+<div class="trust-banners trust-banners--product">
+    <?php foreach ($banners as $banner): ?>
+        <div class="trust-banner-item">
+
+            <?php if ($banner['icon']): ?>
+                <img src="<?= $banner['icon'] ?>" alt="" width="50" />
+            <?php endif; ?>
+
+            <span><?= $banner['text'] ?></span>
+
+        </div>
+    <?php endforeach; ?>
+</div>
